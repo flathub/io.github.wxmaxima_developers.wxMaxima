@@ -37,14 +37,13 @@ modules:
       - --enable-webview
       - --enable-webviewwebkit
     sources:
-      - type: archive
-        url: https://github.com/wxWidgets/wxWidgets/releases/download/v3.3.3/wxWidgets-3.3.3.tar.bz2
-        sha256: 81b09d6dd9f1ed9301f8c55a968a488d0491f264dc2bab19a7e407ac67009482
+      - type: git
+        url: https://github.com/wxWidgets/wxWidgets.git
+        tag: v3.3.4
+        commit: 6a42a4b999b127cf28a8b5fe686da6b8ca93a9b8
         x-checker-data:
-          type: anitya
-          project-id: 5150
-          stable-only: true
-          url-template: https://github.com/wxWidgets/wxWidgets/releases/download/v$version/wxWidgets-$version.tar.bz2
+          type: git
+          tag-pattern: ^v([\d.]+)$
   - name: gnuplot
     buildsystem: autotools
     no-autogen: true
@@ -73,8 +72,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/wxMaxima-developers/wxmaxima.git
-        tag: Version-26.10.0
-        commit: e613aba2bdc7a123f4b57ca7a5468ce57920030a
+        tag: Version-26.12.0
+        commit: 8494c9db106bae167f4d78ac9e18aeba7c001d64
         x-checker-data:
           type: git
           is-main-source: true
