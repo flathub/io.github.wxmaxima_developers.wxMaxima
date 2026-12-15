@@ -39,8 +39,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/wxWidgets/wxWidgets.git
-        tag: v3.3.4
-        commit: 6a42a4b999b127cf28a8b5fe686da6b8ca93a9b8
+        tag: v3.4.0
+        commit: 3b15d25144a3f20634b949222ac6e9972e98272c
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -72,8 +72,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/wxMaxima-developers/wxmaxima.git
-        tag: Version-26.12.0
-        commit: 8494c9db106bae167f4d78ac9e18aeba7c001d64
+        tag: Version-26.12.1
+        commit: 481f36bf80d68ea3d94b8ccc53b6e6efa5f22f24
         x-checker-data:
           type: git
           is-main-source: true
