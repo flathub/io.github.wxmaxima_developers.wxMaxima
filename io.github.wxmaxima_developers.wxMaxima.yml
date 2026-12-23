@@ -72,8 +72,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/wxMaxima-developers/wxmaxima.git
-        tag: Version-26.12.1
-        commit: 481f36bf80d68ea3d94b8ccc53b6e6efa5f22f24
+        tag: Version-26.12.2
+        commit: 21fb797fa03948349ae302b138a440131fe94b79
         x-checker-data:
           type: git
           is-main-source: true
